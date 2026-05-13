@@ -1,0 +1,5 @@
+playwright==1.59
+pandas==3.0.0
+python-dotenv==1.2.0
+customtkinter==5.2.2
+ruff==0.15.12
